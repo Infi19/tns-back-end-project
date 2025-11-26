@@ -36,7 +36,7 @@ A console-based food delivery application built with Java and JDBC.
     ```
 3.  Run the application:
     ```cmd
-    java -cp "bin;lib/mysql-connector-j-8.0.33.jar" com.fooddelivery.Main
+    java -cp "bin;lib/*" com.fooddelivery.Main
     ```
     *Note: You need to download the MySQL JDBC driver jar and place it in a `lib` folder, or update the classpath in the command to point to where your jar is located.*
 
