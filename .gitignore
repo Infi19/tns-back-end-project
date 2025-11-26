@@ -1,0 +1,14 @@
+# Build output
+bin/
+
+# IDE settings
+.vscode/
+.idea/
+*.iml
+.settings/
+.classpath
+.project
+
+# OS generated
+.DS_Store
+Thumbs.db
